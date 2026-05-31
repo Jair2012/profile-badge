@@ -1,0 +1,38 @@
+body {
+    background-image: url("images/pexels-graphnerbd-2815799.jpg");
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    text-align: center;
+
+}
+
+.badge {
+    width: 260px;
+    background-color: white;
+    margin: 180px auto;
+    text-align: center;
+    justify-content: center;
+    font-family: Helvetica, Arial, sans-serif;
+    color: rgba(64, 114, 70, 0.9);
+    padding: 15px 25px;
+    border-radius: 10px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px ,
+    rgba(0,0,0, 0.3) 0px 2px 3px -1px;
+}
+
+.badge img {
+    width: 100px;
+    border-radius: 50px;
+}
+
+.badge a {
+    display: inline-block;
+    color: red;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.badge #email {
+    color: black;
+}
